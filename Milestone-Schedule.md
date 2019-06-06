@@ -1,6 +1,6 @@
 ## June 2019
 * 6/17 - 6/19
- ** GTRI Visit in Atlanta
+  * GTRI Visit in Atlanta
 * 6/24
  * Galois lead tech talk for ASKE phone conference.
 ## July 2019
