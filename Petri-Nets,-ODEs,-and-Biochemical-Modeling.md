@@ -1,5 +1,5 @@
 ## Fluid Petri-nets
-* [Horton, Graham, Vidyadhar G. Kulkarni, David M. Nicol, and Kishor S. Trivedi. "Fluid Stochastic Petri Nets: Theory, Applications, and Solution." (1996).](
+* [Horton, Graham, Vidyadhar G. Kulkarni, David M. Nicol, and Kishor S. Trivedi. "Fluid Stochastic Petri Nets: Theory, Applications, and Solution." (1996).](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.53.8870&rep=rep1&type=pdf)
 * [Silva, Manuel, and Laura Recalde. "On fluidification of Petri Nets: from discrete to hybrid and continuous models." Annual Reviews in Control 28, no. 2 (2004): 253-266.](http://webdiis.unizar.es/GISED/sites/default/files/publications/ADHS03_publicado.pdf)
 * [Ciardo, Gianfranco, David M. Nicol, and Kishor Shridharbhai Trivedi. "Discrete-event simulation of fluid stochastic Petri nets." IEEE transactions on software engineering 25, no. 2 (1999): 207-217.](https://apps.dtic.mil/dtic/tr/fulltext/u2/a325868.pdf)
 * [Tuffin, Bruno, Dong S. Chen, and Kishor S. Trivedi. "Comparison of hybrid systems and fluid stochastic Petri nets." Discrete Event Dynamic Systems 11, no. 1-2 (2001): 77-95.](https://link.springer.com/content/pdf/10.1023/A:1008387132533.pdf)
