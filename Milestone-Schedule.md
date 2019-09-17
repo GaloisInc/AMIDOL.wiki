@@ -32,3 +32,12 @@ the-art approaches."
 * 4/30
   * M15 Milestone Due: "Final code release."
   * M16 Milestone Due: "Phase II Report"
+
+* Mile stone submission:
+
+```
+Joshua.elliott@darpa.mil
+s.p.iyer.civ@mail.mil
+Krista.olson.ctr@darpa.mil
+erin.giblock.ctr@darpa.mil
+```
