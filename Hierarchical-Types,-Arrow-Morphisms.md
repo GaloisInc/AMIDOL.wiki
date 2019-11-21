@@ -1,0 +1,1 @@
+* [The Arrow Class -- Haskell](https://www.haskell.org/arrows/index.html)
