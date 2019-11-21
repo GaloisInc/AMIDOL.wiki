@@ -8,3 +8,4 @@ Welcome to the AMIDOL wiki!
 
 ## Background Reading Lists
 * [[Petri Nets, ODEs, and Biochemical Modeling]]
+* [[Hierarchical Types, Arrow Morphisms]]
